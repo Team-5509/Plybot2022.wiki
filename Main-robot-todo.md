@@ -30,3 +30,8 @@ Welcome to the Plybot2022 Todo!
   * Image the Spark Maxes
     * Use the REV hardware client. https://docs.revrobotics.com/rev-control-system/managing-the-control-system/rev-hardware-client
     * Connect using USB-C cable. Give each Spark Max separate number. Numbers must be different than Talon's.
+  * Image the power distribution hub.
+    * Will follow same instructions as Spark's.
+  * Image the radio. https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/radio-programming.html#programming-your-radio
+ * Programing
+  * Create a new repository. Using Robot Builder, start a new project. Inside Robot Builder, setup your sub-systems and commands.
