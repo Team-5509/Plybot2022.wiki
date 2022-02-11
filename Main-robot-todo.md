@@ -21,7 +21,7 @@ Welcome to the Plybot2022 Todo!
   * Have mentor go over wiring.
     * Double-check polarity.
     * Smoke test.
- * Firmware
+* Firmware
   * Image the RIO. Connect using USB cable. Use the Robo RIO imaging tool.
     * MAKE SURE NO ONE TOUCHES THE CABLE!
   * Image the Talons.
@@ -33,5 +33,5 @@ Welcome to the Plybot2022 Todo!
   * Image the power distribution hub.
     * Will follow same instructions as Spark's.
   * Image the radio. https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/radio-programming.html#programming-your-radio
- * Programing
+* Programing
   * Create a new repository. Using Robot Builder, start a new project. Inside Robot Builder, setup your sub-systems and commands.
